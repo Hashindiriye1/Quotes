@@ -233,6 +233,4 @@ Inga kända buggar för närvarande.
 - **Logging**: Grundläggande logging implementerad med ILogger.
 - **Validering**: Input-validering med Data Annotations i DTOs och Zod i frontend.
 
-## 👨‍💻 Utvecklad av
 
-Skoluppgift - Fullstack .NET + React
