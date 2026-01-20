@@ -1,0 +1,32 @@
+## Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+
+## .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+
+## Node / Frontend
+node_modules/
+dist/
+*.log
+
+## Database
+*.mdf
+*.ldf
+
+## IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+## OS
+.DS_Store
+Thumbs.db
